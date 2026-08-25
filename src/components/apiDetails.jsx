@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { reportApiDefinitions } from "../data/apiDefinitions";
+import { reportApiDefinitions } from "../data/apiDefinitions.js";
 
 
 const CAMPAIGN_TYPES = [

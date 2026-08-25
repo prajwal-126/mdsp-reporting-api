@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react";
 
-import Header from "./components/Header";
-import Sidebar from "./components/Sidebar";
-import ApiDetails from "./components/ApiDetails";
+import Header from "./components/Header.jsx";
+import Sidebar from "./components/Sidebar.jsx";
+import ApiDetails from "./components/ApiDetails.jsx";
 /// changed names
-import AddApiModal from "./components/AddApiModal";
+import AddApiModal from "./components/AddApiModal.jsx";
 
-import { initialApis } from "./data/apis";
+import { initialApis } from "./data/apis.js";
 
-import { apiConfig } from "./data/apiDefinitions";
+import { apiConfig } from "./data/apiDefinitions.js";
 
 export default function App() {
   const [apis, setApis] = useState(initialApis);
