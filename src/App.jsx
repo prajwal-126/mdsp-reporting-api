@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 import ApiDetails from "./components/ApiDetails";
+/// changed names
 import AddApiModal from "./components/AddApiModal";
 
 import { initialApis } from "./data/apis";
